@@ -75,6 +75,14 @@ ul {
   text-decoration: none;
   border-radius: 5px;
 }
+.btn-primary {
+  background: var(--accent);
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 5px;
+}
 
 footer {
   text-align: center;

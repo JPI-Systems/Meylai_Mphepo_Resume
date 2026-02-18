@@ -20,6 +20,7 @@ sections.forEach(sec => {
   sec.style.transition = "all 0.6s ease";
 });
 
+// Download resume function
 function downloadResume() {
   const link = document.createElement("a");
   link.href = "Meylai_Mphepo_Resume.pdf";

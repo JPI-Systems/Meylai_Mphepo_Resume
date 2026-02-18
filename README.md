@@ -4,7 +4,7 @@
 
 This is a modern, interactive web-based resume for Meylai Mphepo, a software developer and aspiring cybersecurity professional. The project showcases technical skills, project experience, education, and professional background in an elegant, responsive web application.
 
-## What I'm Building
+## What I am Building
 
 A **personal digital resume** that serves as both a portfolio and professional introduction. Rather than a static PDF, this is a dynamic web application that demonstrates technical expertise through its implementation while presenting professional information in an engaging format.
 
